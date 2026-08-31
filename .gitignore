@@ -1,0 +1,12 @@
+bin/
+.task
+node_modules
+frontend/dist
+ext-*/
+*.exe
+.playwright-cli
+*.af~lock~
+out-*/
+# games/castle/backend
+/games/**/backend/**/external
+/games/**/backend/**/external.exe
